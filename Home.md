@@ -6,12 +6,17 @@
 * 웹뷰를 통해 코로나19 현황 조회
 
 ## 구현내용
+[MainActivity](page_MainActivity)
 
-[search](page_search)
+[SplashActivity](page_SplashActivity)
 
-[home](page_home)
+[BackPressCloseHandler](page_BackPressCloseHandler)
 
-[webView](page_webView)
+[Search](page_search)
+
+[Home](page_home)
+
+[WebView](page_webView)
 
 ## 사용한 오픈소스
 (https://github.com/ictechgy/MaskRadar) 
