@@ -33,3 +33,14 @@ code:식별코드, name:판매처 명, addr: 주소, type: 01=약국 02:우체�
 
 (https://github.com/wonderful-coding-life/sample-mask)
 
+(https://github.com/whdlscjf97/Covid19_MaskFinder)
+
+(https://github.com/psy1064/CoronaClinicMap)
+
+(https://link2me.tistory.com/1704)
+
+(https://mainia.tistory.com/736)
+
+(https://recipes4dev.tistory.com/149)
+
+
